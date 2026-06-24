@@ -1,0 +1,9 @@
+Secrets/.env
+Secrets/credentials/*
+Logs/*
+Data/cache/*
+Data/temp/*
+Memory/ChromaDB/*
+Memory/PostgreSQL/*
+__pycache__/
+node_modules/
